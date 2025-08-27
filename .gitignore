@@ -1,0 +1,4 @@
+# Ignore disk image files
+*.img
+disk*.img
+// ...existing
